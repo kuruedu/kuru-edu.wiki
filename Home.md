@@ -1,1 +1,4 @@
-Welcome to the kuru-edu wiki!
+Assalamu'alaikum
+Selamat Datang di Wiki KURU-EDU 
+
+
