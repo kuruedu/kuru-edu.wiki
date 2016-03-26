@@ -26,6 +26,6 @@ Apa yang akan dilakukan? membuat karakter laki-laki dan perempuan untuk gamenya
 Hambatan? masih coba-coba belajar unity
 
 5. Zahra
-Apa yang sudah dilakukan? membuat 20 soal dan 20 jawaban untuk mata pelajaran B. Indonesia, Mtk, ipa, dan ips
+Apa yang sudah dilakukan? membuat 20 soal dan 20 jawaban untuk setiap mata pelajaran B. Indonesia, Mtk, ipa, dan ips
 Apa yang akan dilakukan? konsep point per quis yang akan didiskusikan kembali dengan tim
 Hambatan? mengusahakan untuk terus memanagement waktu
