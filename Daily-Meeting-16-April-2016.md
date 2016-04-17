@@ -3,10 +3,7 @@ Tanggal : 9 April 2016
 Lokasi : Kampus B STT-NF
 
 1. Taufiq 
-Apa yang sudah dilakukan? 
-- membuat 100 Tiles dan Graphic Improvement
-- Membuat player melangkah satu per satu di tiap tile
-- Membantu yusuf membuat Credits
+Apa yang sudah dilakukan? membuat 100 Tiles dan Graphic Improvement, Membuat player melangkah satu per satu di tiap tile, Membantu yusuf membuat Credits
 Apa yang akan dilakukan? membuat logic ular (turun) dan tangga (naik)
 Hambatan? belum ada
 
